@@ -1,0 +1,39 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.venvs/
+
+# Data & videos (large binary files / symlinks)
+data/
+shikewei_data
+test_suite/
+test_suite_shikewei
+test_suite_tobe_updated/
+test_suite_with_videos/
+test_video/
+outputs/
+results/
+
+# OS / IDE
+__MACOSX/
+.DS_Store
+*.swp
+*.swo
+.idea/
+.vscode/
+.aone_copilot/
+.claude/settings.local.json
+
+# Archives
+*.zip
+
+# 3D viewer build artifacts
+scripts/3d_viewer/gsplat_src/
+scripts/3d_viewer/*.so
+scripts/3d_viewer/*.c
+scripts/3d_viewer/static/
+
+# Logs
+*.log
+nohup.out

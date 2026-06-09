@@ -1,0 +1,304 @@
+{
+  "/mnt/xlab-nas-wm/gaozhe.gz/hf_datasets/dl3dv_10k_3dgs/008c201a7eff27ce0413f7931a48e92cf05ded9d9b7cf16cc2276ff3b80c7b22/point_cloud/iteration_30000/point_cloud.ply": {
+    "description": "Parks and Recreation Areas (Parks and Recreation)",
+    "tags": [
+      "Parks and Recreation",
+      "outdoor"
+    ],
+    "preview": "/mnt/xlab-nas-wm/gaozhe.gz/hf_datasets/dl3dv_10k_3dgs/008c201a7eff27ce0413f7931a48e92cf05ded9d9b7cf16cc2276ff3b80c7b22/preview.jpg",
+    "source": "DL3DV-10K"
+  },
+  "/mnt/xlab-nas-wm/gaozhe.gz/hf_datasets/dl3dv_10k_3dgs/0032cd2f169847864c28e5e190c2496c03ddd1a5e68d52145634164ebe57d3ac/point_cloud/iteration_30000/point_cloud.ply": {
+    "description": "Zoos Aquariums (Tourist Attractions)",
+    "tags": [
+      "Tourist Attractions",
+      "outdoor"
+    ],
+    "preview": "/mnt/xlab-nas-wm/gaozhe.gz/hf_datasets/dl3dv_10k_3dgs/0032cd2f169847864c28e5e190c2496c03ddd1a5e68d52145634164ebe57d3ac/preview.jpg",
+    "source": "DL3DV-10K"
+  },
+  "/mnt/xlab-nas-wm/gaozhe.gz/hf_datasets/dl3dv_10k_3dgs/00713c8c22cf3b2ef6495b1da5484da9972921442d85a0a3c8be57f7aa9bbbb5/point_cloud/iteration_30000/point_cloud.ply": {
+    "description": "Shopping Malls (Shopping Centers)",
+    "tags": [
+      "Shopping Centers",
+      "indoor"
+    ],
+    "preview": "/mnt/xlab-nas-wm/gaozhe.gz/hf_datasets/dl3dv_10k_3dgs/00713c8c22cf3b2ef6495b1da5484da9972921442d85a0a3c8be57f7aa9bbbb5/preview.jpg",
+    "source": "DL3DV-10K"
+  },
+  "/mnt/xlab-nas-wm/gaozhe.gz/hf_datasets/dl3dv_10k_3dgs/001dccbc1f78146a9f03861026613d8e73f39f372b545b26118e37a23c740d5f/point_cloud/iteration_30000/point_cloud.ply": {
+    "description": "Cultural Centers (Tourist Attractions)",
+    "tags": [
+      "Tourist Attractions",
+      "outdoor"
+    ],
+    "preview": "/mnt/xlab-nas-wm/gaozhe.gz/hf_datasets/dl3dv_10k_3dgs/001dccbc1f78146a9f03861026613d8e73f39f372b545b26118e37a23c740d5f/preview.jpg",
+    "source": "DL3DV-10K"
+  },
+  "/mnt/xlab-nas-wm/gaozhe.gz/hf_datasets/dl3dv_10k_3dgs/00534f5868a6f72e77befbdb06e35ee9dc34e175dddf0e64e8b1922e494c8e24/point_cloud/iteration_30000/point_cloud.ply": {
+    "description": "Lakes (Nature & Outdoors)",
+    "tags": [
+      "Nature & Outdoors",
+      "outdoor"
+    ],
+    "preview": "/mnt/xlab-nas-wm/gaozhe.gz/hf_datasets/dl3dv_10k_3dgs/00534f5868a6f72e77befbdb06e35ee9dc34e175dddf0e64e8b1922e494c8e24/preview.jpg",
+    "source": "DL3DV-10K"
+  },
+  "/mnt/xlab-nas-wm/gaozhe.gz/hf_datasets/dl3dv_10k_3dgs/006771db3c057280f9277e735be6daa24339657ce999216c38da68002a443fed/point_cloud/iteration_30000/point_cloud.ply": {
+    "description": "Sports Stadiums (Parks and Recreation)",
+    "tags": [
+      "Parks and Recreation",
+      "outdoor"
+    ],
+    "preview": "/mnt/xlab-nas-wm/gaozhe.gz/hf_datasets/dl3dv_10k_3dgs/006771db3c057280f9277e735be6daa24339657ce999216c38da68002a443fed/preview.jpg",
+    "source": "DL3DV-10K"
+  },
+  "/mnt/xlab-nas-wm/gaozhe.gz/hf_datasets/dl3dv_10k_3dgs/001486e9fac2a00bd4ff24096b88ee0cf07521470062dd234c45e3aa04d04539/point_cloud/iteration_30000/point_cloud.ply": {
+    "description": "Shopping Malls (Shopping Centers)",
+    "tags": [
+      "Shopping Centers",
+      "indoor"
+    ],
+    "preview": "/mnt/xlab-nas-wm/gaozhe.gz/hf_datasets/dl3dv_10k_3dgs/001486e9fac2a00bd4ff24096b88ee0cf07521470062dd234c45e3aa04d04539/preview.jpg",
+    "source": "DL3DV-10K"
+  },
+  "/mnt/xlab-nas-wm/gaozhe.gz/hf_datasets/dl3dv_10k_3dgs/0003dc82473fd52c53dcbdc2deb4e6e9c3548d6f8c9b03f9ea8d3c7d3ce33546/point_cloud/iteration_30000/point_cloud.ply": {
+    "description": "Furniture Stores (Shopping Centers)",
+    "tags": [
+      "Shopping Centers",
+      "outdoor"
+    ],
+    "preview": "/mnt/xlab-nas-wm/gaozhe.gz/hf_datasets/dl3dv_10k_3dgs/0003dc82473fd52c53dcbdc2deb4e6e9c3548d6f8c9b03f9ea8d3c7d3ce33546/preview.jpg",
+    "source": "DL3DV-10K"
+  },
+  "/mnt/xlab-nas-wm/gaozhe.gz/hf_datasets/arkitscenes_mcmc_3dgs/41048223/ply/point_cloud_30000.ply": {
+    "description": "Indoor Scene (ARKit #41048223)",
+    "tags": [
+      "ARKitScenes",
+      "indoor"
+    ],
+    "preview": "/mnt/xlab-nas-wm/gaozhe.gz/hf_datasets/arkitscenes_mcmc_3dgs/41048223/videos/thumb.jpg",
+    "source": "ARKitScenes"
+  },
+  "/mnt/xlab-nas-wm/gaozhe.gz/hf_datasets/arkitscenes_mcmc_3dgs/41048225/ply/point_cloud_30000.ply": {
+    "description": "Indoor Scene (ARKit #41048225)",
+    "tags": [
+      "ARKitScenes",
+      "indoor"
+    ],
+    "preview": "/mnt/xlab-nas-wm/gaozhe.gz/hf_datasets/arkitscenes_mcmc_3dgs/41048225/videos/thumb.jpg",
+    "source": "ARKitScenes"
+  },
+  "/mnt/xlab-nas-wm/gaozhe.gz/hf_datasets/arkitscenes_mcmc_3dgs/41048229/ply/point_cloud_30000.ply": {
+    "description": "Indoor Scene (ARKit #41048229)",
+    "tags": [
+      "ARKitScenes",
+      "indoor"
+    ],
+    "preview": "/mnt/xlab-nas-wm/gaozhe.gz/hf_datasets/arkitscenes_mcmc_3dgs/41048229/videos/thumb.jpg",
+    "source": "ARKitScenes"
+  },
+  "/mnt/xlab-nas-wm/gaozhe.gz/hf_datasets/arkitscenes_mcmc_3dgs/41048247/ply/point_cloud_30000.ply": {
+    "description": "Indoor Scene (ARKit #41048247)",
+    "tags": [
+      "ARKitScenes",
+      "indoor"
+    ],
+    "preview": null,
+    "source": "ARKitScenes"
+  },
+  "/mnt/xlab-nas-wm/gaozhe.gz/hf_datasets/arkitscenes_mcmc_3dgs/41048262/ply/point_cloud_30000.ply": {
+    "description": "Indoor Scene (ARKit #41048262)",
+    "tags": [
+      "ARKitScenes",
+      "indoor"
+    ],
+    "preview": "/mnt/xlab-nas-wm/gaozhe.gz/hf_datasets/arkitscenes_mcmc_3dgs/41048262/videos/thumb.jpg",
+    "source": "ARKitScenes"
+  },
+  "/mnt/xlab-nas-wm/gaozhe.gz/hf_datasets/arkitscenes_mcmc_3dgs/41048264/ply/point_cloud_30000.ply": {
+    "description": "Indoor Scene (ARKit #41048264)",
+    "tags": [
+      "ARKitScenes",
+      "indoor"
+    ],
+    "preview": "/mnt/xlab-nas-wm/gaozhe.gz/hf_datasets/arkitscenes_mcmc_3dgs/41048264/videos/thumb.jpg",
+    "source": "ARKitScenes"
+  },
+  "/mnt/xlab-nas-wm/gaozhe.gz/hf_datasets/arkitscenes_mcmc_3dgs/42444474/ply/point_cloud_30000.ply": {
+    "description": "Indoor Scene (ARKit #42444474)",
+    "tags": [
+      "ARKitScenes",
+      "indoor"
+    ],
+    "preview": "/mnt/xlab-nas-wm/gaozhe.gz/hf_datasets/arkitscenes_mcmc_3dgs/42444474/videos/thumb.jpg",
+    "source": "ARKitScenes"
+  },
+  "/mnt/xlab-nas-wm/gaozhe.gz/hf_datasets/arkitscenes_mcmc_3dgs/42444477/ply/point_cloud_30000.ply": {
+    "description": "Indoor Scene (ARKit #42444477)",
+    "tags": [
+      "ARKitScenes",
+      "indoor"
+    ],
+    "preview": "/mnt/xlab-nas-wm/gaozhe.gz/hf_datasets/arkitscenes_mcmc_3dgs/42444477/videos/thumb.jpg",
+    "source": "ARKitScenes"
+  },
+  "/mnt/xlab-nas-wm/gaozhe.gz/hf_datasets/arkitscenes_mcmc_3dgs/42444490/ply/point_cloud_30000.ply": {
+    "description": "Indoor Scene (ARKit #42444490)",
+    "tags": [
+      "ARKitScenes",
+      "indoor"
+    ],
+    "preview": "/mnt/xlab-nas-wm/gaozhe.gz/hf_datasets/arkitscenes_mcmc_3dgs/42444490/videos/thumb.jpg",
+    "source": "ARKitScenes"
+  },
+  "/mnt/xlab-nas-wm/gaozhe.gz/hf_datasets/arkitscenes_mcmc_3dgs/42444499/ply/point_cloud_30000.ply": {
+    "description": "Indoor Scene (ARKit #42444499)",
+    "tags": [
+      "ARKitScenes",
+      "indoor"
+    ],
+    "preview": null,
+    "source": "ARKitScenes"
+  },
+  "/mnt/xlab-nas-wm/gaozhe.gz/hf_datasets/arkitscenes_mcmc_3dgs/42444501/ply/point_cloud_30000.ply": {
+    "description": "Indoor Scene (ARKit #42444501)",
+    "tags": [
+      "ARKitScenes",
+      "indoor"
+    ],
+    "preview": "/mnt/xlab-nas-wm/gaozhe.gz/hf_datasets/arkitscenes_mcmc_3dgs/42444501/videos/thumb.jpg",
+    "source": "ARKitScenes"
+  },
+  "/mnt/xlab-nas-wm/gaozhe.gz/hf_datasets/arkitscenes_mcmc_3dgs/42444503/ply/point_cloud_30000.ply": {
+    "description": "Indoor Scene (ARKit #42444503)",
+    "tags": [
+      "ARKitScenes",
+      "indoor"
+    ],
+    "preview": "/mnt/xlab-nas-wm/gaozhe.gz/hf_datasets/arkitscenes_mcmc_3dgs/42444503/videos/thumb.jpg",
+    "source": "ARKitScenes"
+  },
+  "/mnt/xlab-nas-wm/gaozhe.gz/hf_datasets/arkitscenes_mcmc_3dgs/42444511/ply/point_cloud_30000.ply": {
+    "description": "Indoor Scene (ARKit #42444511)",
+    "tags": [
+      "ARKitScenes",
+      "indoor"
+    ],
+    "preview": null,
+    "source": "ARKitScenes"
+  },
+  "/mnt/xlab-nas-wm/gaozhe.gz/hf_datasets/arkitscenes_mcmc_3dgs/42444513/ply/point_cloud_30000.ply": {
+    "description": "Indoor Scene (ARKit #42444513)",
+    "tags": [
+      "ARKitScenes",
+      "indoor"
+    ],
+    "preview": "/mnt/xlab-nas-wm/gaozhe.gz/hf_datasets/arkitscenes_mcmc_3dgs/42444513/videos/thumb.jpg",
+    "source": "ARKitScenes"
+  },
+  "/mnt/xlab-nas-wm/gaozhe.gz/hf_datasets/arkitscenes_mcmc_3dgs/42444514/ply/point_cloud_30000.ply": {
+    "description": "Indoor Scene (ARKit #42444514)",
+    "tags": [
+      "ARKitScenes",
+      "indoor"
+    ],
+    "preview": "/mnt/xlab-nas-wm/gaozhe.gz/hf_datasets/arkitscenes_mcmc_3dgs/42444514/videos/thumb.jpg",
+    "source": "ARKitScenes"
+  },
+  "/mnt/xlab-nas-wm/gaozhe.gz/hf_datasets/arkitscenes_mcmc_3dgs/42444515/ply/point_cloud_30000.ply": {
+    "description": "Indoor Scene (ARKit #42444515)",
+    "tags": [
+      "ARKitScenes",
+      "indoor"
+    ],
+    "preview": null,
+    "source": "ARKitScenes"
+  },
+  "/mnt/xlab-nas-wm/gaozhe.gz/hf_datasets/arkitscenes_mcmc_3dgs/42444517/ply/point_cloud_30000.ply": {
+    "description": "Indoor Scene (ARKit #42444517)",
+    "tags": [
+      "ARKitScenes",
+      "indoor"
+    ],
+    "preview": null,
+    "source": "ARKitScenes"
+  },
+  "/mnt/xlab-nas-wm/gaozhe.gz/hf_datasets/arkitscenes_mcmc_3dgs/42444574/ply/point_cloud_30000.ply": {
+    "description": "Indoor Scene (ARKit #42444574)",
+    "tags": [
+      "ARKitScenes",
+      "indoor"
+    ],
+    "preview": null,
+    "source": "ARKitScenes"
+  },
+  "/mnt/xlab-nas-wm/gaozhe.gz/hf_datasets/holicity_mcmc_3dgs/-0si4j15_zdi-MqqDRMG-A_LD/ckpts/point_cloud_9000.ply": {
+    "description": "London Street (-0si4j15_zdi...)",
+    "tags": [
+      "HoliCity",
+      "outdoor",
+      "street"
+    ],
+    "preview": null,
+    "source": "HoliCity"
+  },
+  "/mnt/xlab-nas-wm/gaozhe.gz/hf_datasets/holicity_mcmc_3dgs/-8dLOawp-UF0DUsj2CNwsA_HD/ckpts/point_cloud_9000.ply": {
+    "description": "London Street (-8dLOawp-UF0...)",
+    "tags": [
+      "HoliCity",
+      "outdoor",
+      "street"
+    ],
+    "preview": null,
+    "source": "HoliCity"
+  },
+  "/mnt/xlab-nas-wm/gaozhe.gz/hf_datasets/holicity_mcmc_3dgs/-F6AlVEmzAWE1Qzs4Oymew_LD/ckpts/point_cloud_9000.ply": {
+    "description": "London Street (-F6AlVEmzAWE...)",
+    "tags": [
+      "HoliCity",
+      "outdoor",
+      "street"
+    ],
+    "preview": null,
+    "source": "HoliCity"
+  },
+  "/mnt/xlab-nas-wm/gaozhe.gz/hf_datasets/holicity_mcmc_3dgs/-GPHgOanka2ZctRXFZquag_LD/ckpts/point_cloud_9000.ply": {
+    "description": "London Street (-GPHgOanka2Z...)",
+    "tags": [
+      "HoliCity",
+      "outdoor",
+      "street"
+    ],
+    "preview": null,
+    "source": "HoliCity"
+  },
+  "/mnt/xlab-nas-wm/gaozhe.gz/hf_datasets/holicity_mcmc_3dgs/-HVkJQIeIUTE0l1WmMmz_g_LD/ckpts/point_cloud_9000.ply": {
+    "description": "London Street (-HVkJQIeIUTE...)",
+    "tags": [
+      "HoliCity",
+      "outdoor",
+      "street"
+    ],
+    "preview": null,
+    "source": "HoliCity"
+  },
+  "/mnt/xlab-nas-wm/gaozhe.gz/hf_datasets/holicity_mcmc_3dgs/06YAT7d6KIdrUHV2YAhtng_LD/ckpts/point_cloud_9000.ply": {
+    "description": "London Street (06YAT7d6KIdr...)",
+    "tags": [
+      "HoliCity",
+      "outdoor",
+      "street"
+    ],
+    "preview": null,
+    "source": "HoliCity"
+  },
+  "/data/oss_bucket_0/gaozhe.gz/threeD_scenarios/playcanvas.ply": {
+    "description": "PlayCanvas Demo Scene",
+    "tags": [
+      "demo"
+    ],
+    "preview": null,
+    "source": "PlayCanvas"
+  }
+}
